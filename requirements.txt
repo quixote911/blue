@@ -1,5 +1,5 @@
 dataclasses==0.6
-pytest==4.3.1
+pytest==9.0.3
 peewee==3.9.2
 boto3==1.9.115
 moto
